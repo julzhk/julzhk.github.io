@@ -5,6 +5,20 @@
     <link>https://julz.dev</link>
     <description>Software developer. I build things. and think about things. and maybe write about them.</description>
     <item>
+      <title>TIL I learned about this discussion on design documents</title>
+      <link>https://julz.dev/posts/how-to-write-software-design-doc.html</link>
+      <guid>https://julz.dev/posts/how-to-write-software-design-doc.html</guid>
+      <pubDate>Mon, 30 Nov 2026 09:05:23 -0400</pubDate>
+      <description>This blog post is great: plenty of hard-won, practical real-life lessons, all distilled into a checklist. How to Write an Effective Software Design Document &amp; here’s an example cited in the post. In…</description>
+    </item>
+    <item>
+      <title>TIL: Book ‘Follow the money’ by Ian Meill</title>
+      <link>https://julz.dev/posts/follow-the-money.html</link>
+      <guid>https://julz.dev/posts/follow-the-money.html</guid>
+      <pubDate>Mon, 30 Nov 2026 09:03:03 -0400</pubDate>
+      <description>Really enjoyed this short book ‘ Follow the money ‘ It’s a simple thesis (And I hope I’m not simplifying it too much) but the style and goals of a software organization are dictated by what funding…</description>
+    </item>
+    <item>
       <title>Claude makes apps now</title>
       <link>https://julz.dev/posts/claude-apps-artifacts.html</link>
       <guid>https://julz.dev/posts/claude-apps-artifacts.html</guid>
@@ -199,20 +213,6 @@
       <guid>https://julz.dev/posts/types-in-python.html</guid>
       <pubDate>Fri, 28 Aug 2026 09:03:06 -0300</pubDate>
       <description>This blog post is great. . I’ve integrated a lot of the ideas in it; the idea of using newType frequently is especially powerful. Dataclasses are the best recent additions to Python! Data Transfer…</description>
-    </item>
-    <item>
-      <title>Papercraft and more</title>
-      <link>https://julz.dev/posts/papercraft-and-more.html</link>
-      <guid>https://julz.dev/posts/papercraft-and-more.html</guid>
-      <pubDate>Fri, 28 Aug 2026 09:01:03 -0300</pubDate>
-      <description>TIL: There’s a hobby and a bunch of tools to make 3D paper sculptures! Unfolder discussion Pandafold Same but for fabric plushies: plushify * Blender plugins * Blender plugin 2 How fun!</description>
-    </item>
-    <item>
-      <title>TIL: this consumer database</title>
-      <link>https://julz.dev/posts/worse-on-purpose.html</link>
-      <guid>https://julz.dev/posts/worse-on-purpose.html</guid>
-      <pubDate>Fri, 28 Aug 2026 09:00:28 -0300</pubDate>
-      <description>‘worse on purpose’ : Joins the dots between corporate buy-out; company gutting and coasting on the brand-name recognition. Looking at you Pyrex . (My glass pan exploded into a million shards and I’m…</description>
     </item>
   </channel>
 </rss>
