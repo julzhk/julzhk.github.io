@@ -5,6 +5,20 @@
     <link>https://julz.dev</link>
     <description>Software developer. I build things. and think about things. and maybe write about them.</description>
     <item>
+      <title>Stanislaw Lem</title>
+      <link>https://julz.dev/posts/stanislaw-lem-reader.html</link>
+      <guid>https://julz.dev/posts/stanislaw-lem-reader.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:21:45 -0400</pubDate>
+      <description>I’ve only read half the ‘cyberiad’, but for something from the sixties, it’s surprisingly applicable to our current AI world: Egotistic squabbling inventors of astonishing technologies? Yep!…</description>
+    </item>
+    <item>
+      <title>Beeps when Claude completes a task</title>
+      <link>https://julz.dev/posts/ring-bell-when-done-claude.html</link>
+      <guid>https://julz.dev/posts/ring-bell-when-done-claude.html</guid>
+      <pubDate>Thu, 03 Dec 2026 12:21:45 -0400</pubDate>
+      <description>Extremely simple but like a microwave, lets you know when Claude’s cooked something up. Put this in : .claude/settings.local.json Mac only, but just change ‘command’ I imagine. Source : -…</description>
+    </item>
+    <item>
       <title>TIL I learned about this discussion on design documents</title>
       <link>https://julz.dev/posts/how-to-write-software-design-doc.html</link>
       <guid>https://julz.dev/posts/how-to-write-software-design-doc.html</guid>
@@ -199,20 +213,6 @@
       <guid>https://julz.dev/posts/python-wrapture.html</guid>
       <pubDate>Tue, 15 Sep 2026 11:52:09 -0300</pubDate>
       <description>Today (via Simon Willison) learned about ‘ wrapture ‘ Looks like a new take on monkeypatching - which always gives me a pause figuring out paths! And in other news:Less TILs then usual as I got a…</description>
-    </item>
-    <item>
-      <title>TIL: the history of the web</title>
-      <link>https://julz.dev/posts/the-history-of-the-web.html</link>
-      <guid>https://julz.dev/posts/the-history-of-the-web.html</guid>
-      <pubDate>Tue, 15 Sep 2026 11:52:09 -0300</pubDate>
-      <description>Just read this history article: https://www.artmann.co/articles/30-years-of-br-tags : super interesting. Obviously there’s going to be omissions and it’s a personal recollection, but curious to see…</description>
-    </item>
-    <item>
-      <title>TIL Deeper look into type in Python</title>
-      <link>https://julz.dev/posts/types-in-python.html</link>
-      <guid>https://julz.dev/posts/types-in-python.html</guid>
-      <pubDate>Fri, 28 Aug 2026 09:03:06 -0300</pubDate>
-      <description>This blog post is great. . I’ve integrated a lot of the ideas in it; the idea of using newType frequently is especially powerful. Dataclasses are the best recent additions to Python! Data Transfer…</description>
     </item>
   </channel>
 </rss>
